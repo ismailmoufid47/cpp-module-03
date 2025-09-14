@@ -41,7 +41,9 @@ DiamondTrap &DiamondTrap::operator=(const DiamondTrap &other)
 		ScavTrap::operator=(other);
 		FragTrap::operator=(other);
 	}
+
 	std::cout << "DiamondTrap " << name << " assigned with copy assignment operator" << std::endl;
+
 	return *this;
 }
 
